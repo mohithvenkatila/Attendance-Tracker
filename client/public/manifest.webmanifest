@@ -1,0 +1,17 @@
+{
+  "name": "AttendTrack — College Attendance & GPA",
+  "short_name": "AttendTrack",
+  "description": "Track college attendance, weekly timetable, 80/20 internal marks, grades, and semester GPA.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
